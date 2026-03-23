@@ -10,16 +10,17 @@ struct Address {
 };
 
 void printAddress(const Address& addr) {
-    std::cout << "Ãîğîä: " << addr.city << "\n"
-        << "Óëèöà: " << addr.street << "\n"
-        << "Íîìåğ äîìà: " << addr.numHouse << "\n"
-        << "Íîìåğ êâàğòèğû: " << addr.numApart << "\n"
-        << "Èíäåêñ: " << addr.index << "\n";
+    std::cout << "Ğ“Ğ¾Ñ€Ğ¾Ğ´: " << addr.city << "\n"
+        << "Ğ£Ğ»Ğ¸Ñ†Ğ°: " << addr.street << "\n"
+        << "ĞĞ¾Ğ¼ĞµÑ€ Ğ´Ğ¾Ğ¼Ğ°: " << addr.numHouse << "\n"
+        << "ĞĞ¾Ğ¼ĞµÑ€ ĞºĞ²Ğ°Ñ€Ñ‚Ğ¸Ñ€Ñ‹: " << addr.numApart << "\n"
+        << "Ğ˜Ğ½Ğ´ĞµĞºÑ: " << addr.index << "\n";
 }
 
 int main() {
-    Address addr1 = { "Ìîñêâà", "Àğáàò", 12, 8, 123456 };
-    Address addr2 = { "Èæåâñê", "Ïóøêèíà", 59, 143, 953769 };
+    setlocale(LC_ALL, "RUSSIAN");
+    Address addr1 = { "ĞœĞ¾ÑĞºĞ²Ğ°", "ĞÑ€Ğ±Ğ°Ñ‚", 12, 8, 123456 };
+    Address addr2 = { "Ğ˜Ğ¶ĞµĞ²ÑĞº", "ĞŸÑƒÑˆĞºĞ¸Ğ½Ğ°", 59, 143, 953769 };
 
     printAddress(addr1);
     std::cout << "\n";
